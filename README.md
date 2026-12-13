@@ -28,6 +28,27 @@ https://raw.githubusercontent.com/wzxyz/shuyuan-km/main/index.json
 | Wolf.com | `ko-wolf` | wfwf558.com | 含成人内容 |
 | Naver Webtoon | `ko-navercomic` | comic.naver.com | 全年龄 |
 
+## 分类筛选
+
+各书源在「浏览」和「搜索」两个入口都提供官网自身的筛选项，选中后直接按该条件取数据：
+
+| 书源 | 筛选项 | 数量 |
+|---|---|---|
+| PandaToons | 题材 | 16 |
+| DDToon | 题材 | 16 |
+| GoodToon | 题材 | 28 |
+| NewXToon | 题材 | 20 |
+| Marumaru | 题材 | 22 |
+| RawDEX | 题材 | 12 |
+| Manga24 | 分类 | 10 |
+| Cookmana | 题材 | 27 |
+| Mangatoki | 排序 | 2 |
+| Naver Webtoon | 排序 | 5 |
+| 11toon | 排序 | 3 |
+| Wolf.com | 排序 | 3 |
+
+Toonkor 站点当前对所有路径返回同一列表（类型、状态、排序均不生效），因此不提供筛选项，避免给出无效的分类。
+
 ## 未收录的站点
 
 以下上游 `src/ko` 站点在移植时无法通过源内实现访问，故未收录：
