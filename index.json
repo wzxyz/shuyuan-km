@@ -9,7 +9,7 @@
     "description": "由 JSON 列表、话次与详情接口提供内容的韩国网漫库。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-cookmana-0.2.0.koma",
-    "sha256": "b00c37e5ba4c44b67d0b5f8ddb2d8e4667633a411cc04c65a6348aa29dbed919",
+    "sha256": "6d47adbc7230cc91476a3cc7b298d2f919c03d5af34fc698b5b36d7881b03262",
     "icon": "batch-01/ko-cookmana-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://cookmana12.com"
@@ -22,9 +22,9 @@
     "nsfw": false,
     "author": "erosTeam",
     "description": "按字母分类的韩国网漫索引，章节页直接列出各自的图片目录。",
-    "contentRating": "nsfw",
+    "contentRating": "mixed",
     "pkg": "batch-01/ko-ddtoon-0.2.0.koma",
-    "sha256": "941aa18c4823bf2e939291530f1631d632258bfa7de43ad3094ae19a6308e16e",
+    "sha256": "8552915899b5c823e924364852ca11ee07d2eb5e218a7b910b34b93663b97a50",
     "icon": "batch-01/ko-ddtoon-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://ddtoon35.com"
@@ -39,7 +39,7 @@
     "description": "自建 Madara 版式的韩国网漫门户，提供推荐书架与各平台标识。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-goodtoon-0.2.0.koma",
-    "sha256": "919500ce43c6cedcf104cd1315c530e1fecc502b08ae575a5a54858551282a76",
+    "sha256": "9f6f88b763d882a2c14073a7c2a8c6eda7d83c9e17d86bc87fd7002d9c93902b",
     "icon": "batch-01/ko-goodtoon-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://www.goodtoon015.com"
@@ -54,7 +54,7 @@
     "description": "Madara 主题的韩国漫画库，收录按月连载与短篇成人向作品。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-manga24-0.2.0.koma",
-    "sha256": "46916f44f9a045e7de17fb11240db7e94a3c008ee3c84b069fbef6adcf221f91",
+    "sha256": "44de50e6e45283bfdd780b6085ad56783f450f18bb24b0e5d669dc9c5031e11a",
     "icon": "batch-01/ko-manga24-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://ko.manga24.net"
@@ -69,7 +69,7 @@
     "description": "采用 JSON 目录接口的韩国同人漫画库，作品按单册收录。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-mangatoki-0.2.0.koma",
-    "sha256": "c117afbbbdb0d04439f685994631da6c78754fe3ec634bfa2747c3bc545915e6",
+    "sha256": "2967cb4557b2e9102cfc57648c91786483666e94d096ba0c3a8aabc15ffcf224",
     "icon": "batch-01/ko-mangatoki-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://mg.mangatoki2.com"
@@ -99,14 +99,14 @@
     "description": "提供 JSON 作品接口与独立阅读接口的韩国网漫服务。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-marumaru-0.2.0.koma",
-    "sha256": "0fe0d9bca45bb62b49ffcf1ded1080a8817d9986d4b3ca8255471913752a1877",
+    "sha256": "9fbceb1ef4706a1b4459bfbc86e038fd6f023e792e41e5cef99779e2306dd59f",
     "icon": "batch-01/ko-marumaru-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://marumaru112.com"
   },
   {
     "id": "com.navercomic.ko.koma",
-    "name": "Naver Webtoon",
+    "name": "NAVER WEBTOON",
     "version": "0.2.0",
     "lang": "ko",
     "nsfw": false,
@@ -114,7 +114,7 @@
     "description": "NAVER Webtoon 韩语站的连载与挑战漫画目录，使用移动版阅读器。",
     "contentRating": "safe",
     "pkg": "batch-01/ko-navercomic-0.2.0.koma",
-    "sha256": "d97b0d9fe2f4724ced4a373d76823495ada9f6d2615cc1af21fea9a3a6ae2e11",
+    "sha256": "123e59c89f426b8ae8618184cca5042c3ab44b5650b0a018ebc0455690d496f4",
     "icon": "batch-01/ko-navercomic-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://comic.naver.com"
@@ -127,9 +127,9 @@
     "nsfw": false,
     "author": "erosTeam",
     "description": "带分页作品索引与 JSON 目录接口的韩国网漫站。",
-    "contentRating": "nsfw",
+    "contentRating": "mixed",
     "pkg": "batch-01/ko-newxtoon-0.2.0.koma",
-    "sha256": "ec5f1065994955905ad0777c4221c6ee13816308ebcf3ffedda0d5fd69196d76",
+    "sha256": "c9e3fdc6878ca52da3b4dbeb92ec0bac9d88db17bcb2a262deffb77772a7cedb",
     "icon": "batch-01/ko-newxtoon-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://newxtoon5.com"
@@ -144,7 +144,7 @@
     "description": "自建阅读器的韩国网漫门户，提供分页浏览索引与作品资料表。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-pandatoons-0.2.0.koma",
-    "sha256": "b59e8146c7f78d2f3d017f40a5fd15e0e776136e07d09138d680e603d8ed9a29",
+    "sha256": "1b1c41edfbdb2f489d2db7a3a14ba734d6adff1dae332671b5bbc00ddbb74b03",
     "icon": "batch-01/ko-pandatoons-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://pandatoons.com"
@@ -159,7 +159,7 @@
     "description": "韩国原始漫画与网漫库，自建阅读器，收录连载动作与成人向作品。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-rawdex-0.2.0.koma",
-    "sha256": "5c508fb7f8303f06a93601efb586f0ddf88bcd0195bad12b1dbd04ee2c2b67bd",
+    "sha256": "b650c640b989e2ce618c9119403098b7203e7d65009ccffbe5672d1747b8934d",
     "icon": "batch-01/ko-rawdex-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://rawdex.net"
@@ -172,9 +172,9 @@
     "nsfw": false,
     "author": "erosTeam",
     "description": "基于 gnuboard 的韩国网漫站，作品按话次连载并提供整页阅读。",
-    "contentRating": "nsfw",
+    "contentRating": "mixed",
     "pkg": "batch-01/ko-toon11-0.2.0.koma",
-    "sha256": "158ff21b80ffc88a4f3c95dd7cb921c759062150b25842a29e62e67046e2fdcd",
+    "sha256": "786713641a71a26fbe34a2c96925882793967a63a18e70c42675769ad5c74778",
     "icon": "batch-01/ko-toon11-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://www.11toon.com"
@@ -202,9 +202,9 @@
     "nsfw": false,
     "author": "erosTeam",
     "description": "按星期编排书架的韩国网漫与漫画门户，提供话次列表与滚动阅读。",
-    "contentRating": "nsfw",
+    "contentRating": "mixed",
     "pkg": "batch-01/ko-toonkor-0.2.0.koma",
-    "sha256": "0b110bfdfc0e14524ec5de1d76111eb2645e09bd2320a85ad62f41d914faf7b6",
+    "sha256": "f73c06a08f9d05820889492be49a08c639495405aeaf3fb8254588e3ab1b54a2",
     "icon": "batch-01/ko-toonkor-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://015.toonkor.net"
@@ -219,7 +219,7 @@
     "description": "使用 EUC-KR 编码的韩国网漫与漫画门户，提供缩略图网格与作品话次页。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-wolf-0.2.0.koma",
-    "sha256": "87e52d0bb837febf7917584c18699a7e42dd8ed27febf3b103edcc69aa012a78",
+    "sha256": "f9188c92e841b4e26428bd4164ea41adb8a561146a80140e0d7716efe7618f32",
     "icon": "batch-01/ko-wolf-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://wfwf558.com"
