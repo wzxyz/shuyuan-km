@@ -75,6 +75,21 @@
     "homepage": "https://mg.mangatoki2.com"
   },
   {
+    "id": "com.manhwaclub.en.koma",
+    "name": "ManhwaClub.net",
+    "version": "0.1.5",
+    "lang": "en",
+    "nsfw": true,
+    "author": "erosTeam",
+    "description": "英文版韩国漫画站，Madara 阅读器，按作品区分译版与生肉话次。",
+    "contentRating": "nsfw",
+    "pkg": "batch-01/ko-manhwaclub-0.1.5.koma",
+    "sha256": "30b8cf3bf599fb884930adc308c2374d0134e9b071f36ef17b8308f5a84787ff",
+    "icon": "batch-01/ko-manhwaclub-icon.png",
+    "minAppVersion": "1.5.5",
+    "homepage": "https://manhwaclub.net"
+  },
+  {
     "id": "com.marumaru.ko.koma",
     "name": "Marumaru",
     "version": "0.2.0",
@@ -163,6 +178,21 @@
     "icon": "batch-01/ko-toon11-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://www.11toon.com"
+  },
+  {
+    "id": "com.toonily.en.koma",
+    "name": "Toonily",
+    "version": "0.1.5",
+    "lang": "en",
+    "nsfw": false,
+    "author": "erosTeam",
+    "description": "英文版韩国网漫书库，Madara 阅读器，含作品索引与标签检索。",
+    "contentRating": "mixed",
+    "pkg": "batch-01/ko-toonily-0.1.5.koma",
+    "sha256": "5bb207e9c56b044aa0afc5447457b8ef5b853cfb791579a349ddd9a9435d9201",
+    "icon": "batch-01/ko-toonily-icon.png",
+    "minAppVersion": "1.5.5",
+    "homepage": "https://toonily.com"
   },
   {
     "id": "com.toonkor.ko.koma",
