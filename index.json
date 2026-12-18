@@ -9,7 +9,7 @@
     "description": "由 JSON 列表、话次与详情接口提供内容的韩国网漫库。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-cookmana-0.2.0.koma",
-    "sha256": "6d47adbc7230cc91476a3cc7b298d2f919c03d5af34fc698b5b36d7881b03262",
+    "sha256": "562115a21a7a675278abdc6fea94acb08cca496071b1d9394b757a1e12b2c941",
     "icon": "batch-01/ko-cookmana-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://cookmana12.com"
@@ -24,7 +24,7 @@
     "description": "按字母分类的韩国网漫索引，章节页直接列出各自的图片目录。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-ddtoon-0.2.0.koma",
-    "sha256": "8552915899b5c823e924364852ca11ee07d2eb5e218a7b910b34b93663b97a50",
+    "sha256": "f49a6da7bb5d411d4647a22257c9ea37639e9d213051fd7cb7ad0d7e92f6c6a5",
     "icon": "batch-01/ko-ddtoon-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://ddtoon35.com"
@@ -39,7 +39,7 @@
     "description": "自建 Madara 版式的韩国网漫门户，提供推荐书架与各平台标识。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-goodtoon-0.2.0.koma",
-    "sha256": "9f6f88b763d882a2c14073a7c2a8c6eda7d83c9e17d86bc87fd7002d9c93902b",
+    "sha256": "452a25630940a564cb3d50a30632eb64429befb8fc82101900e11d760f9ddc40",
     "icon": "batch-01/ko-goodtoon-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://www.goodtoon015.com"
@@ -54,7 +54,7 @@
     "description": "Madara 主题的韩国漫画库，收录按月连载与短篇成人向作品。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-manga24-0.2.0.koma",
-    "sha256": "44de50e6e45283bfdd780b6085ad56783f450f18bb24b0e5d669dc9c5031e11a",
+    "sha256": "30190dc8e20b906f1f6a1f90501cf6856da73c60b09b706f2521b656af4dc221",
     "icon": "batch-01/ko-manga24-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://ko.manga24.net"
@@ -69,7 +69,7 @@
     "description": "采用 JSON 目录接口的韩国同人漫画库，作品按单册收录。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-mangatoki-0.2.0.koma",
-    "sha256": "2967cb4557b2e9102cfc57648c91786483666e94d096ba0c3a8aabc15ffcf224",
+    "sha256": "903394fbd0e4e570465514dd7802084c0a5e1de3522fb56438d7cb3847714c1d",
     "icon": "batch-01/ko-mangatoki-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://mg.mangatoki2.com"
@@ -84,7 +84,7 @@
     "description": "英文版韩国漫画站，Madara 阅读器，按作品区分译版与生肉话次。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-manhwaclub-0.1.5.koma",
-    "sha256": "30b8cf3bf599fb884930adc308c2374d0134e9b071f36ef17b8308f5a84787ff",
+    "sha256": "1bab5b6ad9e0ed381f249cd151f1196ead4c7a8f1f5637a1b42a8f6990ad7337",
     "icon": "batch-01/ko-manhwaclub-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://manhwaclub.net"
@@ -99,7 +99,7 @@
     "description": "提供 JSON 作品接口与独立阅读接口的韩国网漫服务。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-marumaru-0.2.0.koma",
-    "sha256": "9fbceb1ef4706a1b4459bfbc86e038fd6f023e792e41e5cef99779e2306dd59f",
+    "sha256": "b65d550c578eca26dd843ed6a4c6085c47188878115f0ccf54e01c0a6f2022a6",
     "icon": "batch-01/ko-marumaru-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://marumaru112.com"
@@ -114,7 +114,7 @@
     "description": "NAVER Webtoon 韩语站的连载与挑战漫画目录，使用移动版阅读器。",
     "contentRating": "safe",
     "pkg": "batch-01/ko-navercomic-0.2.0.koma",
-    "sha256": "123e59c89f426b8ae8618184cca5042c3ab44b5650b0a018ebc0455690d496f4",
+    "sha256": "259439335b9a5f9c5f2cc609725ba2f692e634310c5b367f237c521cacace397",
     "icon": "batch-01/ko-navercomic-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://comic.naver.com"
@@ -129,7 +129,7 @@
     "description": "带分页作品索引与 JSON 目录接口的韩国网漫站。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-newxtoon-0.2.0.koma",
-    "sha256": "c9e3fdc6878ca52da3b4dbeb92ec0bac9d88db17bcb2a262deffb77772a7cedb",
+    "sha256": "7ea7c769259d4c0d4c0735eb2b48c6aa56edb0188ffef19c865971be969129a1",
     "icon": "batch-01/ko-newxtoon-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://newxtoon5.com"
@@ -144,7 +144,7 @@
     "description": "自建阅读器的韩国网漫门户，提供分页浏览索引与作品资料表。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-pandatoons-0.2.0.koma",
-    "sha256": "1b1c41edfbdb2f489d2db7a3a14ba734d6adff1dae332671b5bbc00ddbb74b03",
+    "sha256": "4ab4bece7633d8da0007befd16e665dbbe2f15dd0e02c9c89383fc64ea094790",
     "icon": "batch-01/ko-pandatoons-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://pandatoons.com"
@@ -159,7 +159,7 @@
     "description": "韩国原始漫画与网漫库，自建阅读器，收录连载动作与成人向作品。",
     "contentRating": "nsfw",
     "pkg": "batch-01/ko-rawdex-0.2.0.koma",
-    "sha256": "b650c640b989e2ce618c9119403098b7203e7d65009ccffbe5672d1747b8934d",
+    "sha256": "53f6269cccd13abbddb1ceadc67120f20a06aed840f59e43aee6355a2ee464bf",
     "icon": "batch-01/ko-rawdex-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://rawdex.net"
@@ -174,7 +174,7 @@
     "description": "基于 gnuboard 的韩国网漫站，作品按话次连载并提供整页阅读。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-toon11-0.2.0.koma",
-    "sha256": "786713641a71a26fbe34a2c96925882793967a63a18e70c42675769ad5c74778",
+    "sha256": "f72fab44df7f35cd0cf9bc2c106f568b03bcd1371920ee99b7438bee2fc6f455",
     "icon": "batch-01/ko-toon11-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://www.11toon.com"
@@ -189,7 +189,7 @@
     "description": "英文版韩国网漫书库，Madara 阅读器，含作品索引与标签检索。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-toonily-0.1.5.koma",
-    "sha256": "5bb207e9c56b044aa0afc5447457b8ef5b853cfb791579a349ddd9a9435d9201",
+    "sha256": "bf38fed5138ff85287724eaa33dfbd872bc15ae19814d4a8adb448aefc284278",
     "icon": "batch-01/ko-toonily-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://toonily.com"
@@ -204,7 +204,7 @@
     "description": "按星期编排书架的韩国网漫与漫画门户，提供话次列表与滚动阅读。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-toonkor-0.2.0.koma",
-    "sha256": "f73c06a08f9d05820889492be49a08c639495405aeaf3fb8254588e3ab1b54a2",
+    "sha256": "dd6a7bb7befc6469f0b09feaa69e4d61bb909d59a44adffa57aa8fb2390efaac",
     "icon": "batch-01/ko-toonkor-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://015.toonkor.net"
@@ -219,7 +219,7 @@
     "description": "使用 EUC-KR 编码的韩国网漫与漫画门户，提供缩略图网格与作品话次页。",
     "contentRating": "mixed",
     "pkg": "batch-01/ko-wolf-0.2.0.koma",
-    "sha256": "f9188c92e841b4e26428bd4164ea41adb8a561146a80140e0d7716efe7618f32",
+    "sha256": "d349dd14838bced2de30451eebaf663ec7e06972255377207266d19811ca017b",
     "icon": "batch-01/ko-wolf-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://wfwf558.com"
