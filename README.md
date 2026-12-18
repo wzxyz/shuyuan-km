@@ -27,6 +27,17 @@ https://raw.githubusercontent.com/wzxyz/shuyuan-km/main/index.json
 | 11toon | `ko-toon11` | www.11toon.com | 含成人内容 |
 | Wolf.com | `ko-wolf` | wfwf558.com | 含成人内容 |
 | Naver Webtoon | `ko-navercomic` | comic.naver.com | 全年龄 |
+| Toonily | `ko-toonily` | toonily.com | 含成人内容 |
+| ManhwaClub.net | `ko-manhwaclub` | manhwaclub.net | 成人向 |
+
+## 新增：英文源（覆盖 A Dangerous Deal）
+
+`A Dangerous Deal and The Girl Next Door`（韩文原名 `위험한 거래 그리고 옆집 여자`）此前只有 RawDEX 与 Toonkor 收录，现补充两个英文源：
+
+- **Toonily**（`ko-toonily`）：Madara 阅读器，作品经 `/serie/` 索引，实测 74 章。
+- **ManhwaClub.net**（`ko-manhwaclub`）：Madara 阅读器，实测 75 话（译版），生肉 raw 话按上游 en/ko 规则过滤掉。
+
+两者均移植自 keiyoushi/extensions-source（`src/en/toonily`、`src/all/manhwaclubnet`）并在真实站点验证。
 
 ## 分类筛选
 
