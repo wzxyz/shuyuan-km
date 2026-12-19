@@ -32,14 +32,14 @@
   {
     "id": "com.goodtoon.ko.koma",
     "name": "GoodToon",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "lang": "ko",
     "nsfw": false,
     "author": "erosTeam",
     "description": "自建 Madara 版式的韩国网漫门户，提供推荐书架与各平台标识。",
     "contentRating": "mixed",
-    "pkg": "batch-01/ko-goodtoon-0.2.2.koma",
-    "sha256": "8f4d9ad6309ed29afe7be2b9dd9d07084a1554a5df5677f7022131830cf59cad",
+    "pkg": "batch-01/ko-goodtoon-0.2.3.koma",
+    "sha256": "3cd7ffcb371e5b32d37e41901aa80be3bf186c99fad849cd19b7c5755d211078",
     "icon": "batch-01/ko-goodtoon-icon.png",
     "minAppVersion": "1.5.5",
     "homepage": "https://www.goodtoon015.com"
